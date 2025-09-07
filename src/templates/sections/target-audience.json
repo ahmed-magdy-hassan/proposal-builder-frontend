@@ -1,0 +1,236 @@
+{
+  "id": "target-audience",
+  "title": "Target Audience",
+  "type": "target-audience",
+  "order": 6,
+  "content": [
+    {
+      "id": "audience-title",
+      "type": "text",
+      "data": {
+        "text": "Target Audience Analysis",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "audience-intro",
+      "type": "text",
+      "data": {
+        "text": "Understanding your target audience is crucial for creating a website that resonates with your users and drives conversions. Based on our research and your input, we've identified key audience segments.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "primary-audience",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#10b981", "position": 0 },
+            { "color": "#059669", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "primary-audience-title",
+          "type": "text",
+          "data": {
+            "text": "Primary Audience",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "primary-audience-content",
+          "type": "text",
+          "data": {
+            "text": "**Business Decision Makers (35-55 years old)**\n\n• **Demographics:** C-level executives, directors, and managers\n• **Pain Points:** Need efficient solutions, time constraints, budget considerations\n• **Goals:** Improve business performance, streamline operations, competitive advantage\n• **Behavior:** Research extensively, value ROI, prefer detailed information\n• **Preferred Content:** Case studies, detailed specifications, ROI calculations\n• **Device Usage:** Primarily desktop, some tablet usage during meetings",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "secondary-audience",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#fef3c7", "position": 0 },
+            { "color": "#fde68a", "position": 50 },
+            { "color": "#f59e0b", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "secondary-audience-title",
+          "type": "text",
+          "data": {
+            "text": "Secondary Audience",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px",
+              "textShadow": "0 4px 8px rgba(0,0,0,0.3)"
+            }
+          }
+        },
+        {
+          "id": "secondary-audience-content",
+          "type": "text",
+          "data": {
+            "text": "**Technical Implementers (25-45 years old)**\n\n• **Demographics:** IT professionals, developers, technical leads\n• **Pain Points:** Need technical details, integration requirements, scalability concerns\n• **Goals:** Find reliable, scalable solutions that integrate well with existing systems\n• **Behavior:** Focus on technical specifications, prefer demos and documentation\n• **Preferred Content:** Technical documentation, API references, integration guides\n• **Device Usage:** Mixed desktop and mobile, often on-the-go\n\n**End Users (18-65 years old)**\n\n• **Demographics:** General consumers, employees, end customers\n• **Pain Points:** Need intuitive interfaces, quick access to information\n• **Goals:** Complete tasks efficiently, find relevant information quickly\n• **Behavior:** Quick scanning, mobile-first usage, social sharing\n• **Preferred Content:** Visual content, testimonials, easy-to-scan information\n• **Device Usage:** Primarily mobile, some desktop",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto",
+              "textShadow": "0 2px 4px rgba(0,0,0,0.3)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "audience-insights",
+      "type": "table",
+      "data": {
+        "headers": [
+          "Audience Segment",
+          "Key Characteristics",
+          "Design Implications"
+        ],
+        "rows": [
+          [
+            "Business Decision Makers",
+            "Time-pressed, ROI-focused, detailed information seekers",
+            "Clear value propositions, detailed case studies, executive summaries"
+          ],
+          [
+            "Technical Implementers",
+            "Detail-oriented, integration-focused, documentation seekers",
+            "Technical specifications, API docs, integration guides"
+          ],
+          [
+            "End Users",
+            "Mobile-first, quick scanning, social sharing",
+            "Mobile-optimized, visual content, social proof, easy navigation"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "1000px",
+          "margin": "60px auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "20px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem",
+          "verticalAlign": "top"
+        },
+        "headerStyle": {
+          "backgroundColor": "#1e293b",
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    },
+    {
+      "id": "user-journey",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#8b5cf6", "position": 0 },
+            { "color": "#7c3aed", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "journey-title",
+          "type": "text",
+          "data": {
+            "text": "User Journey Mapping",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "journey-content",
+          "type": "text",
+          "data": {
+            "text": "**Awareness Stage:**\nUsers discover your brand through search, social media, or referrals. They need clear value propositions and social proof.\n\n**Consideration Stage:**\nUsers evaluate your solution against competitors. They need detailed information, case studies, and testimonials.\n\n**Decision Stage:**\nUsers are ready to make a decision. They need clear calls-to-action, pricing information, and easy contact methods.\n\n**Retention Stage:**\nUsers become customers and need ongoing support, updates, and additional value.\n\n**Advocacy Stage:**\nSatisfied customers become advocates, sharing your brand and referring others.",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

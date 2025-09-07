@@ -1,0 +1,342 @@
+{
+  "id": "investment-table",
+  "title": "Investment Table",
+  "type": "investment-table",
+  "order": 10,
+  "content": [
+    {
+      "id": "investment-title",
+      "type": "text",
+      "data": {
+        "text": "Detailed Investment Breakdown",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "investment-intro",
+      "type": "text",
+      "data": {
+        "text": "A comprehensive breakdown of all project costs, ensuring complete transparency in our pricing structure.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "main-investment-table",
+      "type": "table",
+      "data": {
+        "headers": [
+          "Service Category",
+          "Description",
+          "Hours",
+          "Rate",
+          "Subtotal"
+        ],
+        "rows": [
+          [
+            "Project Management",
+            "Overall project coordination, client communication, quality assurance",
+            "40",
+            "$150",
+            "$6,000"
+          ],
+          [
+            "Discovery & Strategy",
+            "Requirements gathering, user research, technical planning",
+            "30",
+            "$150",
+            "$4,500"
+          ],
+          [
+            "UI/UX Design",
+            "Wireframing, visual design, prototyping, user testing",
+            "50",
+            "$125",
+            "$6,250"
+          ],
+          [
+            "Frontend Development",
+            "React.js development, responsive design, animations",
+            "80",
+            "$125",
+            "$10,000"
+          ],
+          [
+            "Backend Development",
+            "API development, database design, CMS integration",
+            "60",
+            "$125",
+            "$7,500"
+          ],
+          [
+            "Testing & QA",
+            "Quality assurance, cross-browser testing, performance optimization",
+            "25",
+            "$100",
+            "$2,500"
+          ],
+          [
+            "Deployment & Launch",
+            "Production setup, go-live support, training",
+            "15",
+            "$100",
+            "$1,500"
+          ],
+          [
+            "Project Contingency",
+            "Buffer for scope adjustments and unforeseen requirements",
+            "20",
+            "$100",
+            "$2,000"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "1000px",
+          "margin": "0 auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "16px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem"
+        },
+        "headerStyle": {
+          "backgroundColor": "#1e293b",
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    },
+    {
+      "id": "totals-section",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#3b82f6", "position": 0 },
+            { "color": "#1d4ed8", "position": 100 }
+          ]
+        },
+        "padding": "40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "totals-table",
+          "type": "table",
+          "data": {
+            "headers": ["Description", "Amount"],
+            "rows": [
+              ["Subtotal (320 hours)", "$40,250"],
+              ["Discount (15% early bird)", "-$6,038"],
+              ["Subtotal After Discount", "$34,212"],
+              ["Tax (8.5%)", "$2,908"],
+              ["Total Investment", "$37,120"]
+            ],
+            "style": {
+              "width": "100%",
+              "maxWidth": "500px",
+              "margin": "0 auto",
+              "borderCollapse": "collapse"
+            },
+            "cellStyle": {
+              "padding": "16px",
+              "textAlign": "left",
+              "border": "1px solid rgba(255,255,255,0.2)",
+              "fontSize": "1.1rem",
+              "color": "#ffffff"
+            },
+            "headerStyle": {
+              "backgroundColor": "rgba(255,255,255,0.1)",
+              "color": "#ffffff",
+              "fontWeight": "bold",
+              "fontSize": "1.2rem"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "payment-schedule",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "solid",
+        "backgroundColor": "#f8fafc",
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "payment-title",
+          "type": "text",
+          "data": {
+            "text": "Payment Schedule",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#1e293b",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "payment-table",
+          "type": "table",
+          "data": {
+            "headers": ["Payment", "Amount", "Due Date", "Milestone"],
+            "rows": [
+              [
+                "Initial Payment",
+                "$11,136 (30%)",
+                "Contract signing",
+                "Project initiation"
+              ],
+              [
+                "Mid-Project Payment",
+                "$14,848 (40%)",
+                "Design approval",
+                "Development begins"
+              ],
+              [
+                "Final Payment",
+                "$11,136 (30%)",
+                "Project completion",
+                "Website launch"
+              ]
+            ],
+            "style": {
+              "width": "100%",
+              "maxWidth": "800px",
+              "margin": "0 auto",
+              "borderCollapse": "collapse"
+            },
+            "cellStyle": {
+              "padding": "20px",
+              "textAlign": "center",
+              "border": "1px solid #e5e7eb",
+              "fontSize": "1.1rem"
+            },
+            "headerStyle": {
+              "backgroundColor": "#1e293b",
+              "color": "#ffffff",
+              "fontWeight": "bold",
+              "fontSize": "1.2rem"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "additional-costs",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#10b981", "position": 0 },
+            { "color": "#059669", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "additional-costs-title",
+          "type": "text",
+          "data": {
+            "text": "Additional Costs (Not Included)",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "additional-costs-content",
+          "type": "text",
+          "data": {
+            "text": "**Third-Party Services:**\n• Domain registration: $15-50/year\n• SSL certificate: $50-200/year\n• Hosting: $50-500/month (depending on requirements)\n• Email hosting: $5-20/user/month\n• Analytics tools: $0-100/month\n\n**Content & Assets:**\n• Professional photography: $500-2,000\n• Stock images: $100-500\n• Copywriting services: $1,000-5,000\n• Video production: $2,000-10,000\n\n**Ongoing Services:**\n• Maintenance & updates: $500-1,500/month\n• Security monitoring: $100-300/month\n• Performance optimization: $200-500/month\n• Content updates: $100-500/month",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "value-summary",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "solid",
+        "backgroundColor": "#1e293b",
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "value-summary-title",
+          "type": "text",
+          "data": {
+            "text": "Value Summary",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "value-summary-content",
+          "type": "text",
+          "data": {
+            "text": "**What You Get for $37,120:**\n\n• **320+ hours** of professional development work\n• **Complete website** with modern design and functionality\n• **Content management system** for easy updates\n• **Mobile-responsive design** that works on all devices\n• **SEO optimization** for better search rankings\n• **Performance optimization** for fast loading times\n• **Security implementation** to protect your data\n• **30-day warranty** on all deliverables\n• **Training and documentation** for your team\n• **1 year hosting** (if required)\n\n**Expected ROI:** 200-400% within the first year\n**Timeline:** 8-12 weeks from start to finish\n**Support:** 30 days post-launch included",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

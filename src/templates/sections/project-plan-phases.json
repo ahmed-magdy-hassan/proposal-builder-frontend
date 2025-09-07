@@ -1,0 +1,288 @@
+{
+  "id": "project-plan-phases",
+  "title": "Project Plan in Phases",
+  "type": "project-plan-phases",
+  "order": 8,
+  "content": [
+    {
+      "id": "phases-title",
+      "type": "text",
+      "data": {
+        "text": "Project Plan in Phases",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "phases-intro",
+      "type": "text",
+      "data": {
+        "text": "Our structured approach ensures clear milestones, regular communication, and successful project delivery. Each phase builds upon the previous one, with continuous feedback and iteration.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "phase-1",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#3b82f6", "position": 0 },
+            { "color": "#1d4ed8", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "phase-1-title",
+          "type": "text",
+          "data": {
+            "text": "Phase 1: Discovery & Strategy (2 weeks)",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "phase-1-content",
+          "type": "text",
+          "data": {
+            "text": "**Week 1: Requirements Gathering**\n• Stakeholder interviews and workshops\n• Business goals and success metrics definition\n• User research and persona development\n• Competitive analysis and market research\n• Technical requirements assessment\n\n**Week 2: Strategy & Planning**\n• Information architecture design\n• User journey mapping\n• Technical architecture planning\n• Project timeline and resource allocation\n• Risk assessment and mitigation planning\n\n**Deliverables:**\n• Project requirements document\n• User personas and journey maps\n• Technical architecture blueprint\n• Detailed project timeline\n• Risk assessment report",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#fef7ff", "position": 0 },
+            { "color": "#f3e8ff", "position": 50 },
+            { "color": "#e9d5ff", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "phase-2-title",
+          "type": "text",
+          "data": {
+            "text": "Phase 2: Design & Prototyping (3 weeks)",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#1e293b",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "phase-2-content",
+          "type": "text",
+          "data": {
+            "text": "**Week 3: Wireframing & Information Architecture**\n• Site map and navigation structure\n• Low-fidelity wireframes for all pages\n• User flow optimization\n• Content hierarchy planning\n• Mobile-first responsive planning\n\n**Week 4: Visual Design & Branding**\n• Brand identity refinement\n• Color palette and typography selection\n• High-fidelity mockups for key pages\n• Component library development\n• Design system creation\n\n**Week 5: Interactive Prototyping**\n• Clickable prototypes for user testing\n• Animation and interaction design\n• User testing and feedback collection\n• Design iteration based on feedback\n• Final design approval\n\n**Deliverables:**\n• Complete wireframe set\n• Visual design mockups\n• Interactive prototypes\n• Design system documentation\n• User testing report",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#374151",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#10b981", "position": 0 },
+            { "color": "#059669", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "phase-3-title",
+          "type": "text",
+          "data": {
+            "text": "Phase 3: Development & Integration (4-6 weeks)",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "phase-3-content",
+          "type": "text",
+          "data": {
+            "text": "**Weeks 6-7: Frontend Development**\n• React.js/Next.js application setup\n• Component development and styling\n• Responsive design implementation\n• Animation and interaction development\n• Cross-browser testing and optimization\n\n**Weeks 8-9: Backend Development**\n• API development and database setup\n• User authentication and authorization\n• Content management system integration\n• Third-party service integrations\n• Security implementation\n\n**Weeks 10-11: Integration & Testing**\n• Frontend and backend integration\n• End-to-end testing\n• Performance optimization\n• Security testing and vulnerability assessment\n• User acceptance testing\n\n**Deliverables:**\n• Fully functional website\n• Content management system\n• API documentation\n• Test reports and bug fixes\n• Performance optimization report",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#8b5cf6", "position": 0 },
+            { "color": "#7c3aed", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "phase-4-title",
+          "type": "text",
+          "data": {
+            "text": "Phase 4: Launch & Support (1 week)",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "phase-4-content",
+          "type": "text",
+          "data": {
+            "text": "**Week 12: Deployment & Go-Live**\n• Production environment setup\n• Domain configuration and SSL setup\n• Content migration and final testing\n• Performance monitoring setup\n• Go-live support and issue resolution\n\n**Post-Launch Support:**\n• 30-day warranty period\n• Bug fixes and minor adjustments\n• Performance monitoring and optimization\n• User training and documentation\n• Handover to maintenance team\n\n**Deliverables:**\n• Live website\n• Deployment documentation\n• User training materials\n• Maintenance guidelines\n• Performance monitoring setup",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline-visual",
+      "type": "table",
+      "data": {
+        "headers": ["Phase", "Duration", "Key Activities", "Milestones"],
+        "rows": [
+          [
+            "Discovery & Strategy",
+            "2 weeks",
+            "Requirements gathering, User research, Technical planning",
+            "Project kickoff, Requirements approval"
+          ],
+          [
+            "Design & Prototyping",
+            "3 weeks",
+            "Wireframing, Visual design, User testing",
+            "Design approval, Prototype validation"
+          ],
+          [
+            "Development & Integration",
+            "4-6 weeks",
+            "Frontend/Backend development, Testing, Optimization",
+            "Feature completion, Testing sign-off"
+          ],
+          [
+            "Launch & Support",
+            "1 week",
+            "Deployment, Go-live, Training",
+            "Website launch, Project handover"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "1200px",
+          "margin": "60px auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "20px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem",
+          "verticalAlign": "top"
+        },
+        "headerStyle": {
+          "backgroundColor": "#1e293b",
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    }
+  ]
+}

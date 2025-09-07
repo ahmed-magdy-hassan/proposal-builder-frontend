@@ -1,0 +1,193 @@
+{
+  "id": "goals-objectives",
+  "title": "Goals & Objectives",
+  "type": "goals-objectives",
+  "order": 5,
+  "content": [
+    {
+      "id": "goals-title",
+      "type": "text",
+      "data": {
+        "text": "Goals & Objectives",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "goals-intro",
+      "type": "text",
+      "data": {
+        "text": "Our primary goal is to create a website that not only looks great but also drives real business results. We've identified key objectives that will guide our design and development process.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "primary-goals",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#3b82f6", "position": 0 },
+            { "color": "#1d4ed8", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "primary-goals-title",
+          "type": "text",
+          "data": {
+            "text": "Primary Goals",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "primary-goals-list",
+          "type": "text",
+          "data": {
+            "text": "**1. Enhanced User Experience**\nCreate an intuitive, engaging user experience that keeps visitors on your site longer and encourages them to take action.\n\n**2. Mobile-First Design**\nEnsure your website looks and functions perfectly on all devices, from desktop to mobile.\n\n**3. Improved Conversion Rates**\nOptimize the user journey to increase the percentage of visitors who become customers or leads.\n\n**4. Brand Consistency**\nDevelop a cohesive visual identity that reinforces your brand values and differentiates you from competitors.\n\n**5. Performance Optimization**\nDeliver fast loading times and smooth interactions that keep users engaged.",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "objectives-grid",
+      "type": "table",
+      "data": {
+        "headers": ["Objective", "Success Metric", "Timeline"],
+        "rows": [
+          [
+            "Increase website traffic",
+            "25% increase in organic traffic",
+            "3 months post-launch"
+          ],
+          [
+            "Improve user engagement",
+            "40% increase in time on site",
+            "2 months post-launch"
+          ],
+          [
+            "Boost conversion rates",
+            "30% increase in lead generation",
+            "4 months post-launch"
+          ],
+          [
+            "Enhance mobile experience",
+            "90%+ mobile usability score",
+            "Launch"
+          ],
+          ["Optimize page speed", "Under 3 seconds load time", "Launch"],
+          [
+            "Improve SEO rankings",
+            "Top 3 positions for target keywords",
+            "6 months post-launch"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "900px",
+          "margin": "60px auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "16px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem"
+        },
+        "headerStyle": {
+          "backgroundColor": "#f8fafc",
+          "color": "#1e293b",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    },
+    {
+      "id": "success-factors",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#fef3c7", "position": 0 },
+            { "color": "#fde68a", "position": 50 },
+            { "color": "#f59e0b", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "success-title",
+          "type": "text",
+          "data": {
+            "text": "Key Success Factors",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px",
+              "textShadow": "0 4px 8px rgba(0,0,0,0.3)"
+            }
+          }
+        },
+        {
+          "id": "success-content",
+          "type": "text",
+          "data": {
+            "text": "**Collaborative Approach**\nWe work closely with your team throughout the project to ensure our solutions align with your business goals and user needs.\n\n**Data-Driven Decisions**\nEvery design and development decision is backed by research, user testing, and performance data.\n\n**Scalable Solutions**\nWe build your website with future growth in mind, ensuring it can evolve with your business.\n\n**Ongoing Optimization**\nOur relationship doesn't end at launch - we provide ongoing support and optimization to ensure continued success.",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto",
+              "textShadow": "0 2px 4px rgba(0,0,0,0.3)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "basic-container",
+  "type": "container",
+  "columns": 2,
+  "layout": "equal",
+  "children": [
+    {
+      "id": "text-element-1",
+      "type": "text",
+      "data": {
+        "text": "Left Column Content",
+        "isRichText": false
+      },
+      "order": 0,
+      "styles": {
+        "fontSize": 16,
+        "textAlign": "left"
+      }
+    },
+    {
+      "id": "text-element-2",
+      "type": "text",
+      "data": {
+        "text": "Right Column Content",
+        "isRichText": false
+      },
+      "order": 1,
+      "styles": {
+        "fontSize": 16,
+        "textAlign": "left"
+      }
+    }
+  ],
+  "order": 0,
+  "styles": {
+    "backgroundColor": "#f8f9fa",
+    "padding": {
+      "top": 20,
+      "right": 20,
+      "bottom": 20,
+      "left": 20
+    },
+    "borderRadius": 8,
+    "gap": 16
+  }
+}

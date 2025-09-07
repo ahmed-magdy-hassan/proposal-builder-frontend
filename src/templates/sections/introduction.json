@@ -1,0 +1,104 @@
+{
+  "id": "introduction",
+  "title": "Introduction",
+  "type": "intro",
+  "order": 1,
+  "pageStyles": {
+    "backgroundType": "gradient",
+    "gradient": {
+      "type": "linear",
+      "direction": "135deg",
+      "stops": [
+        { "color": "#1e40af", "position": 0 },
+        { "color": "#7c3aed", "position": 50 },
+        { "color": "#059669", "position": 100 }
+      ]
+    },
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "opacity": 0.3,
+      "position": "center",
+      "size": "cover"
+    },
+    "textColor": "#ffffff",
+    "padding": {
+      "top": 80,
+      "right": 40,
+      "bottom": 80,
+      "left": 40
+    }
+  },
+  "containers": [
+    {
+      "id": "intro-hero-container",
+      "type": "container",
+      "columns": 1,
+      "layout": "equal",
+      "order": 0,
+      "styles": {
+        "textAlign": "center",
+        "minHeight": "60vh",
+        "display": "flex",
+        "flexDirection": "column",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "intro-title",
+          "type": "text",
+          "data": {
+            "text": "A new voyage of excellence awaits!",
+            "isRichText": false
+          },
+          "order": 0,
+          "styles": {
+            "fontSize": 48,
+            "fontWeight": "bold",
+            "color": "#ffffff",
+            "fontFamily": "Inter, sans-serif",
+            "lineHeight": 1.2,
+            "marginBottom": 24,
+            "textShadow": "0 4px 8px rgba(0,0,0,0.3)"
+          }
+        },
+        {
+          "id": "intro-subtitle",
+          "type": "text",
+          "data": {
+            "text": "We sincerely appreciate your interest in partnering with Voima for the design and development of your upcoming website.",
+            "isRichText": false
+          },
+          "order": 1,
+          "styles": {
+            "fontSize": 20,
+            "fontWeight": "400",
+            "color": "#e2e8f0",
+            "fontFamily": "Inter, sans-serif",
+            "lineHeight": 1.6,
+            "marginBottom": 32,
+            "maxWidth": "800px"
+          }
+        },
+        {
+          "id": "intro-description",
+          "type": "text",
+          "data": {
+            "text": "It has been a pleasure to explore your vision and goals with Brand Bold.<br/><br/>In this proposal, we present our strategy to deliver your project with precision — including the key processes and estimated costs.<br/>We are confident this collaboration will be both impactful and inspiring.<br/><br/>Together, let's create something extraordinary!",
+            "isRichText": true
+          },
+          "order": 2,
+          "styles": {
+            "fontSize": 18,
+            "fontWeight": "400",
+            "color": "#cbd5e1",
+            "fontFamily": "Inter, sans-serif",
+            "lineHeight": 1.8,
+            "maxWidth": "700px",
+            "textAlign": "left"
+          }
+        }
+      ]
+    }
+  ],
+  "content": []
+}

@@ -1,0 +1,132 @@
+{
+  "id": "who-we-are",
+  "title": "Who We Are",
+  "type": "who-we-are",
+  "order": 2,
+  "content": [
+    {
+      "id": "who-title-section",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#8b5cf6", "position": 0 },
+            { "color": "#3b82f6", "position": 50 },
+            { "color": "#10b981", "position": 100 }
+          ]
+        },
+        "padding": "80px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "who-title",
+          "type": "text",
+          "data": {
+            "text": "Who We Are",
+            "style": {
+              "fontSize": "2.5rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "center",
+              "marginBottom": "0px",
+              "textShadow": "0 4px 8px rgba(0,0,0,0.3)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "who-content",
+      "type": "image-text",
+      "data": {
+        "layout": "left-image",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+          "alt": "Voima Team",
+          "width": "400px",
+          "height": "300px"
+        },
+        "text": {
+          "content": "Voima is a leading digital agency specializing in creating exceptional web experiences that drive business growth. With over 5 years of experience in the industry, we've helped hundreds of clients transform their digital presence.\n\nOur team consists of passionate designers, developers, and strategists who are dedicated to delivering innovative solutions that exceed expectations. We believe in the power of collaboration and work closely with our clients to understand their unique needs and goals.\n\n**Our Core Values:**\n• **Innovation** - We stay ahead of the curve with cutting-edge technologies\n• **Quality** - We never compromise on the quality of our work\n• **Collaboration** - We work as an extension of your team\n• **Results** - We focus on delivering measurable business outcomes",
+          "style": {
+            "fontSize": "1.1rem",
+            "lineHeight": "1.7",
+            "color": "#374151",
+            "fontFamily": "Inter, sans-serif"
+          }
+        }
+      }
+    },
+    {
+      "id": "who-stats",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#f0f9ff", "position": 0 },
+            { "color": "#e0f2fe", "position": 50 },
+            { "color": "#bae6fd", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "stats-title",
+          "type": "text",
+          "data": {
+            "text": "Our Impact in Numbers",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#1e293b",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "stats-grid",
+          "type": "table",
+          "data": {
+            "headers": ["Metric", "Value"],
+            "rows": [
+              ["Projects Completed", "200+"],
+              ["Happy Clients", "150+"],
+              ["Years of Experience", "5+"],
+              ["Team Members", "25+"],
+              ["Countries Served", "15+"],
+              ["Awards Won", "12+"]
+            ],
+            "style": {
+              "width": "100%",
+              "maxWidth": "600px",
+              "margin": "0 auto",
+              "borderCollapse": "collapse"
+            },
+            "cellStyle": {
+              "padding": "16px",
+              "textAlign": "center",
+              "border": "1px solid #e5e7eb",
+              "fontSize": "1.1rem"
+            },
+            "headerStyle": {
+              "backgroundColor": "#3b82f6",
+              "color": "#ffffff",
+              "fontWeight": "bold"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

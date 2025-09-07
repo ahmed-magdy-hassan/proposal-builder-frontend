@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+  <head>
+    <title>PDF Export Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  </head>
+  <body>
+    <h1>PDF Export Test</h1>
+    <div
+      id="test-content"
+      style="
+        width: 210mm;
+        height: 297mm;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981);
+        color: white;
+        padding: 20mm;
+        font-family: Arial, sans-serif;
+      "
+    >
+      <h1 style="font-size: 3rem; margin-bottom: 2rem">VOIMA</h1>
+      <h2 style="font-size: 1.5rem; margin-bottom: 3rem">PROPOSAL BUILDER</h2>
+      <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem">
+        Website Design & Development Proposal
+      </h3>
+      <p style="font-size: 1.25rem; margin-bottom: 2rem">
+        Prepared for: Ahmed Magdy
+      </p>
+      <p style="font-size: 1rem">Date: [Current Date]</p>
+    </div>
+
+    <button
+      onclick="testPDFExport()"
+      style="margin: 20px; padding: 10px 20px; font-size: 16px"
+    >
+      Test PDF Export
+    </button>
+
+    <script>
+      async function testPDFExport() {
+        try {
+          console.log('Starting PDF export test...');
+
+          const element = document.getElementById('test-content');
+          console.log('Element found:', element);
+          console.log(
+            'Element dimensions:',
+            element.offsetWidth,
+            'x',
+            element.offsetHeight
+          );
+          console.log('Element content:', element.innerHTML.substring(0, 200));
+
+          const canvas = await html2canvas(element, {
+            scale: 3,
+            useCORS: true,
+            allowTaint: true,
+            backgroundColor: null,
+            width: element.offsetWidth,
+            height: element.offsetHeight,
+            logging: true,
+          });
+
+          console.log('Canvas created:', canvas.width, 'x', canvas.height);
+
+          const pdf = new jsPDF({
+            orientation: 'portrait',
+            unit: 'mm',
+            format: 'a4',
+          });
+
+          const pageWidth = 210 - 40; // A4 width minus margins
+          const pageHeight = 297 - 40; // A4 height minus margins
+
+          const imgWidth = pageWidth;
+          const imgHeight = (canvas.height * imgWidth) / canvas.width;
+          const finalHeight = Math.min(imgHeight, pageHeight);
+          const finalWidth = (canvas.width * finalHeight) / canvas.height;
+
+          const imgData = canvas.toDataURL('image/png', 1.0);
+          pdf.addImage(imgData, 'PNG', 20, 20, finalWidth, finalHeight);
+
+          pdf.save('test-proposal.pdf');
+          console.log('PDF saved successfully!');
+        } catch (error) {
+          console.error('Error in PDF export test:', error);
+        }
+      }
+    </script>
+  </body>
+</html>

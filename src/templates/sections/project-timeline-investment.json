@@ -1,0 +1,290 @@
+{
+  "id": "project-timeline-investment",
+  "title": "Project Timeline & Investment",
+  "type": "project-timeline-investment",
+  "order": 9,
+  "content": [
+    {
+      "id": "timeline-title",
+      "type": "text",
+      "data": {
+        "text": "Project Timeline & Investment",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "timeline-intro",
+      "type": "text",
+      "data": {
+        "text": "Transparent pricing and clear timelines ensure you know exactly what to expect throughout the project. Our investment structure is designed to provide maximum value while maintaining flexibility.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "investment-overview",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#3b82f6", "position": 0 },
+            { "color": "#1d4ed8", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "investment-title",
+          "type": "text",
+          "data": {
+            "text": "Investment Overview",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "investment-summary",
+          "type": "text",
+          "data": {
+            "text": "**Total Project Investment: $25,000 - $35,000**\n\n*Final pricing depends on specific requirements and scope adjustments*\n\n**Payment Structure:**\n• 30% upfront (Project initiation)\n• 40% at design approval (Mid-project)\n• 30% at project completion (Final delivery)\n\n**What's Included:**\n• Complete website design and development\n• Content management system\n• SEO optimization\n• 30-day post-launch support\n• Training and documentation\n• 1 year hosting (if required)",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline-breakdown",
+      "type": "table",
+      "data": {
+        "headers": [
+          "Phase",
+          "Duration",
+          "Investment",
+          "Payment Due",
+          "Key Deliverables"
+        ],
+        "rows": [
+          [
+            "Discovery & Strategy",
+            "2 weeks",
+            "$5,000",
+            "Upfront (30%)",
+            "Requirements doc, Technical architecture"
+          ],
+          [
+            "Design & Prototyping",
+            "3 weeks",
+            "$8,000",
+            "Design approval (40%)",
+            "Wireframes, Visual designs, Prototypes"
+          ],
+          [
+            "Development & Integration",
+            "4-6 weeks",
+            "$15,000",
+            "Project completion (30%)",
+            "Fully functional website, CMS"
+          ],
+          [
+            "Launch & Support",
+            "1 week",
+            "$2,000",
+            "Included in final payment",
+            "Deployment, Training, Documentation"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "1200px",
+          "margin": "60px auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "16px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem",
+          "verticalAlign": "top"
+        },
+        "headerStyle": {
+          "backgroundColor": "#1e293b",
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    },
+    {
+      "id": "additional-services",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "solid",
+        "backgroundColor": "#f8fafc",
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "additional-title",
+          "type": "text",
+          "data": {
+            "text": "Additional Services",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#1e293b",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "additional-content",
+          "type": "text",
+          "data": {
+            "text": "**Optional Add-ons (Available at additional cost):**\n\n• **E-commerce Integration:** $5,000 - $10,000\n  Shopping cart, payment processing, inventory management\n\n• **Advanced Analytics Setup:** $2,000\n  Google Analytics 4, conversion tracking, custom dashboards\n\n• **Content Creation:** $3,000 - $8,000\n  Professional copywriting, photography, video production\n\n• **Ongoing Maintenance:** $500 - $1,500/month\n  Regular updates, security monitoring, performance optimization\n\n• **SEO Services:** $2,000 - $5,000\n  Keyword research, content optimization, link building\n\n• **Social Media Integration:** $1,500 - $3,000\n  Social login, sharing features, social media feeds",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#374151",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "value-proposition",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#10b981", "position": 0 },
+            { "color": "#059669", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "value-title",
+          "type": "text",
+          "data": {
+            "text": "Why This Investment Makes Sense",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "value-content",
+          "type": "text",
+          "data": {
+            "text": "**ROI Expectations:**\n• 25-40% increase in website traffic within 6 months\n• 30-50% improvement in conversion rates\n• 20-35% increase in lead generation\n• 15-25% improvement in user engagement\n\n**Long-term Benefits:**\n• Professional online presence that builds trust\n• Scalable platform that grows with your business\n• Reduced maintenance costs through modern architecture\n• Competitive advantage in your market\n• Measurable business impact and growth\n\n**Risk Mitigation:**\n• Fixed-price contracts with clear scope\n• Regular milestone reviews and approvals\n• 30-day warranty on all deliverables\n• Transparent communication throughout the project",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#8b5cf6", "position": 0 },
+            { "color": "#7c3aed", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "next-steps-title",
+          "type": "text",
+          "data": {
+            "text": "Next Steps",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "next-steps-content",
+          "type": "text",
+          "data": {
+            "text": "**Ready to Get Started?**\n\n1. **Review & Approve Proposal**\n   Review this proposal and let us know if you have any questions\n\n2. **Sign Contract & Initial Payment**\n   We'll prepare the contract and begin project initiation\n\n3. **Project Kickoff Meeting**\n   Schedule a kickoff meeting to align on goals and timeline\n\n4. **Begin Discovery Phase**\n   Start the 2-week discovery and strategy phase\n\n**Timeline to Start:**\n• Contract signing: 1-2 business days\n• Project kickoff: Within 1 week of contract signing\n• First deliverable: 2 weeks after kickoff\n\n**Questions?**\nContact us at [email] or [phone] to discuss any aspect of this proposal.",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

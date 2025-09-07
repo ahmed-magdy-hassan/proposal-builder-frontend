@@ -1,0 +1,253 @@
+{
+  "id": "development-scope",
+  "title": "Development Scope",
+  "type": "development-scope",
+  "order": 7,
+  "content": [
+    {
+      "id": "scope-title",
+      "type": "text",
+      "data": {
+        "text": "Development Scope",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "scope-intro",
+      "type": "text",
+      "data": {
+        "text": "Our comprehensive development approach ensures your website is built to the highest standards with modern technologies and best practices.",
+        "style": {
+          "fontSize": "1.2rem",
+          "lineHeight": "1.7",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "maxWidth": "800px",
+          "margin": "0 auto 60px auto"
+        }
+      }
+    },
+    {
+      "id": "frontend-development",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#3b82f6", "position": 0 },
+            { "color": "#1d4ed8", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "frontend-title",
+          "type": "text",
+          "data": {
+            "text": "Frontend Development",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "frontend-content",
+          "type": "text",
+          "data": {
+            "text": "**Technologies & Frameworks:**\n• React.js / Next.js for dynamic user interfaces\n• TypeScript for type safety and better development experience\n• Tailwind CSS for responsive, utility-first styling\n• Framer Motion for smooth animations and transitions\n\n**Key Features:**\n• Responsive design that works on all devices\n• Fast loading times with code splitting and optimization\n• Accessibility compliance (WCAG 2.1 AA)\n• SEO optimization with server-side rendering\n• Progressive Web App (PWA) capabilities\n• Cross-browser compatibility testing",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend-development",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#fef3c7", "position": 0 },
+            { "color": "#fde68a", "position": 50 },
+            { "color": "#f59e0b", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "backend-title",
+          "type": "text",
+          "data": {
+            "text": "Backend Development",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px",
+              "textShadow": "0 4px 8px rgba(0,0,0,0.3)"
+            }
+          }
+        },
+        {
+          "id": "backend-content",
+          "type": "text",
+          "data": {
+            "text": "**Technologies & Infrastructure:**\n• Node.js with Express.js for server-side logic\n• PostgreSQL or MongoDB for database management\n• Redis for caching and session management\n• AWS/Google Cloud for scalable hosting\n• Docker for containerization and deployment\n\n**Key Features:**\n• RESTful API design with comprehensive documentation\n• User authentication and authorization\n• Content management system (CMS)\n• Database optimization and indexing\n• Automated testing and CI/CD pipeline\n• Security best practices and data protection",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "700px",
+              "margin": "0 auto",
+              "textShadow": "0 2px 4px rgba(0,0,0,0.3)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "scope-details",
+      "type": "table",
+      "data": {
+        "headers": ["Phase", "Deliverables", "Timeline", "Dependencies"],
+        "rows": [
+          [
+            "Discovery & Planning",
+            "Requirements document, Technical architecture, Project timeline",
+            "2 weeks",
+            "Client input, Stakeholder interviews"
+          ],
+          [
+            "Design & Prototyping",
+            "Wireframes, Visual designs, Interactive prototypes",
+            "3 weeks",
+            "Brand guidelines, Content strategy"
+          ],
+          [
+            "Frontend Development",
+            "Responsive website, Component library, Testing",
+            "4 weeks",
+            "Design approval, Content ready"
+          ],
+          [
+            "Backend Development",
+            "API development, Database setup, CMS integration",
+            "3 weeks",
+            "Frontend structure, Third-party integrations"
+          ],
+          [
+            "Integration & Testing",
+            "Full-stack integration, QA testing, Performance optimization",
+            "2 weeks",
+            "Frontend and backend completion"
+          ],
+          [
+            "Deployment & Launch",
+            "Production deployment, DNS setup, Go-live support",
+            "1 week",
+            "Client approval, Final testing"
+          ]
+        ],
+        "style": {
+          "width": "100%",
+          "maxWidth": "1200px",
+          "margin": "60px auto",
+          "borderCollapse": "collapse"
+        },
+        "cellStyle": {
+          "padding": "16px",
+          "textAlign": "left",
+          "border": "1px solid #e5e7eb",
+          "fontSize": "1rem",
+          "verticalAlign": "top"
+        },
+        "headerStyle": {
+          "backgroundColor": "#1e293b",
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "fontSize": "1.1rem"
+        }
+      }
+    },
+    {
+      "id": "technical-requirements",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#10b981", "position": 0 },
+            { "color": "#059669", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "requirements-title",
+          "type": "text",
+          "data": {
+            "text": "Technical Requirements",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "requirements-content",
+          "type": "text",
+          "data": {
+            "text": "**Performance Standards:**\n• Page load time under 3 seconds\n• 95+ Google PageSpeed score\n• 99.9% uptime guarantee\n• Mobile-first responsive design\n\n**Security Measures:**\n• SSL certificate implementation\n• Regular security updates\n• Data encryption in transit and at rest\n• GDPR compliance implementation\n\n**Browser Support:**\n• Chrome, Firefox, Safari, Edge (latest 2 versions)\n• Internet Explorer 11+ (if required)\n• Mobile browsers (iOS Safari, Chrome Mobile)\n\n**Accessibility:**\n• WCAG 2.1 AA compliance\n• Screen reader compatibility\n• Keyboard navigation support\n• Color contrast compliance",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

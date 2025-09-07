@@ -1,0 +1,178 @@
+{
+  "id": "roles-responsibilities",
+  "title": "Roles & Responsibilities",
+  "type": "roles-responsibilities",
+  "order": 12,
+  "containers": [
+    {
+      "id": "main-container",
+      "type": "container",
+      "columns": 1,
+      "layout": "full",
+      "order": 0,
+      "children": [
+        {
+          "id": "roles-title",
+          "type": "text",
+          "data": {
+            "text": "Roles & Responsibilities",
+            "isRichText": false
+          },
+          "order": 0,
+          "styles": {
+            "fontSize": "2.5rem",
+            "fontWeight": "bold",
+            "color": "#1e293b",
+            "fontFamily": "Inter, sans-serif",
+            "textAlign": "center",
+            "marginBottom": "40px"
+          }
+        },
+        {
+          "id": "roles-intro",
+          "type": "text",
+          "data": {
+            "text": "Clear roles and responsibilities ensure smooth project execution and successful delivery. Both teams have defined responsibilities that contribute to project success.",
+            "isRichText": false
+          },
+          "order": 1,
+          "styles": {
+            "fontSize": "1.2rem",
+            "lineHeight": "1.7",
+            "color": "#374151",
+            "fontFamily": "Inter, sans-serif",
+            "textAlign": "center",
+            "maxWidth": "800px",
+            "margin": "0 auto 60px auto"
+          }
+        },
+        {
+          "id": "voima-team",
+          "type": "colored-background",
+          "data": {
+            "text": "**Voima Team Responsibilities**\n\n**Project Management**\n• Overall project coordination and timeline management\n• Regular client communication and status updates\n• Quality assurance and deliverable review\n• Risk management and issue resolution\n\n**Design & User Experience**\n• User research and persona development\n• Wireframing and visual design creation\n• User interface design and prototyping\n• User testing and feedback incorporation\n\n**Development & Technical**\n• Frontend and backend development\n• Database design and implementation\n• Third-party integrations and API development\n• Performance optimization and security implementation\n\n**Testing & Quality Assurance**\n• Comprehensive testing across all devices and browsers\n• Performance testing and optimization\n• Security testing and vulnerability assessment\n• User acceptance testing coordination\n\n**Deployment & Support**\n• Production environment setup and configuration\n• Website deployment and go-live support\n• Training and documentation creation\n• 30-day post-launch support and maintenance",
+            "isRichText": true,
+            "backgroundColor": "#3b82f6",
+            "textColor": "#ffffff",
+            "padding": 40,
+            "borderRadius": 8,
+            "textAlign": "left"
+          },
+          "order": 2,
+          "styles": {
+            "marginBottom": "40px"
+          }
+        },
+        {
+          "id": "client-team",
+          "type": "colored-background",
+          "data": {
+            "text": "**Client Team Responsibilities**\n\n**Project Leadership**\n• Designate a primary project contact and decision maker\n• Provide clear business objectives and success metrics\n• Participate in regular project meetings and reviews\n• Make timely decisions to keep project on track\n\n**Content & Information**\n• Provide all necessary content, images, and brand assets\n• Review and approve content before implementation\n• Ensure content accuracy and brand consistency\n• Provide feedback within agreed timeframes\n\n**Stakeholder Management**\n• Coordinate internal stakeholder reviews and approvals\n• Communicate project updates to relevant team members\n• Gather and consolidate feedback from multiple sources\n• Ensure alignment with business goals and requirements\n\n**Testing & Feedback**\n• Participate in user acceptance testing\n• Provide detailed feedback on design and functionality\n• Test website on various devices and browsers\n• Approve final deliverables before launch\n\n**Business Requirements**\n• Define target audience and user personas\n• Provide access to existing systems and integrations\n• Share relevant business processes and workflows\n• Communicate any changes in requirements promptly",
+            "isRichText": true,
+            "backgroundColor": "#f59e0b",
+            "textColor": "#ffffff",
+            "padding": 40,
+            "borderRadius": 8,
+            "textAlign": "left"
+          },
+          "order": 3,
+          "styles": {
+            "marginBottom": "40px"
+          }
+        },
+        {
+          "id": "team-structure",
+          "type": "table",
+          "data": {
+            "headers": [
+              "Role",
+              "Voima Team Member",
+              "Client Team Member",
+              "Primary Responsibilities"
+            ],
+            "rows": [
+              [
+                "Project Manager",
+                "Sarah Johnson",
+                "John Smith (Primary Contact)",
+                "Overall coordination, communication, timeline management"
+              ],
+              [
+                "UI/UX Designer",
+                "Mike Chen",
+                "Lisa Davis (Marketing Director)",
+                "Design approval, brand guidelines, user feedback"
+              ],
+              [
+                "Frontend Developer",
+                "Alex Rodriguez",
+                "Tom Wilson (IT Director)",
+                "Technical requirements, integration needs"
+              ],
+              [
+                "Backend Developer",
+                "Emma Thompson",
+                "Tom Wilson (IT Director)",
+                "Database requirements, security policies"
+              ],
+              [
+                "QA Tester",
+                "David Kim",
+                "Sarah Brown (Operations Manager)",
+                "Testing coordination, bug reporting"
+              ],
+              [
+                "Content Specialist",
+                "N/A",
+                "Jennifer Lee (Content Manager)",
+                "Content creation, review, and approval"
+              ]
+            ]
+          },
+          "order": 4,
+          "styles": {
+            "marginBottom": "40px"
+          }
+        },
+        {
+          "id": "communication-plan",
+          "type": "colored-background",
+          "data": {
+            "text": "**Communication Plan**\n\n**Regular Meetings:**\n• Weekly status calls (Fridays at 2 PM EST)\n• Bi-weekly design reviews (Tuesdays at 10 AM EST)\n• Monthly stakeholder updates (First Monday of each month)\n• Ad-hoc meetings as needed for urgent issues\n\n**Communication Channels:**\n• Email: Primary communication method\n• Slack: Real-time collaboration and quick questions\n• Zoom: Video calls for meetings and presentations\n• Project management tool: Task tracking and updates\n\n**Response Times:**\n• Urgent issues: 4 hours during business hours\n• General questions: 24 hours during business hours\n• Design feedback: 48 hours for review and response\n• Content approval: 72 hours for review and feedback\n\n**Documentation:**\n• All decisions and changes documented in writing\n• Meeting notes shared within 24 hours\n• Project status reports sent weekly\n• Final documentation provided at project completion",
+            "isRichText": true,
+            "backgroundColor": "#10b981",
+            "textColor": "#ffffff",
+            "padding": 40,
+            "borderRadius": 8,
+            "textAlign": "left"
+          },
+          "order": 5,
+          "styles": {
+            "marginBottom": "40px"
+          }
+        },
+        {
+          "id": "success-metrics",
+          "type": "colored-background",
+          "data": {
+            "text": "**Success Metrics & KPIs**\n\n**Project Success Metrics:**\n• On-time delivery: 100% of milestones met on schedule\n• Budget adherence: Project completed within agreed budget\n• Quality standards: All deliverables meet or exceed requirements\n• Client satisfaction: 90%+ satisfaction rating on all deliverables\n\n**Technical Performance:**\n• Page load speed: Under 3 seconds on all pages\n• Mobile responsiveness: 100% compatibility across devices\n• Browser compatibility: Support for all major browsers\n• Security compliance: Pass all security audits and tests\n\n**Business Impact:**\n• User engagement: 25%+ increase in time on site\n• Conversion rates: 30%+ improvement in lead generation\n• Search rankings: Top 3 positions for target keywords\n• User satisfaction: 85%+ positive user feedback\n\n**Team Performance:**\n• Communication effectiveness: 95%+ response rate within agreed timeframes\n• Collaboration quality: Smooth handoffs between team members\n• Problem resolution: 90%+ of issues resolved within 24 hours\n• Knowledge transfer: Complete documentation and training provided",
+            "isRichText": true,
+            "backgroundColor": "#1e40af",
+            "textColor": "#ffffff",
+            "padding": 40,
+            "borderRadius": 8,
+            "textAlign": "left"
+          },
+          "order": 6,
+          "styles": {}
+        }
+      ],
+      "styles": {
+        "padding": "0px",
+        "minHeight": "100vh",
+        "width": "100%"
+      }
+    }
+  ],
+  "content": []
+}

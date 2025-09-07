@@ -1,0 +1,128 @@
+{
+  "id": "client-project-overview",
+  "title": "Client Project Overview",
+  "type": "client-project-overview",
+  "order": 4,
+  "content": [
+    {
+      "id": "overview-title",
+      "type": "text",
+      "data": {
+        "text": "Project Overview",
+        "style": {
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "color": "#1e293b",
+          "fontFamily": "Inter, sans-serif",
+          "textAlign": "center",
+          "marginBottom": "40px"
+        }
+      }
+    },
+    {
+      "id": "overview-hero",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "gradient",
+        "gradient": {
+          "type": "linear",
+          "direction": "135deg",
+          "stops": [
+            { "color": "#f8fafc", "position": 0 },
+            { "color": "#e2e8f0", "position": 100 }
+          ]
+        },
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "overview-subtitle",
+          "type": "text",
+          "data": {
+            "text": "Understanding Your Vision",
+            "style": {
+              "fontSize": "1.5rem",
+              "fontWeight": "600",
+              "color": "#3b82f6",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "24px"
+            }
+          }
+        },
+        {
+          "id": "overview-description",
+          "type": "text",
+          "data": {
+            "text": "Based on our initial discussions, we understand that you're looking to create a modern, professional website that will serve as the digital face of your business. This project represents an opportunity to establish a strong online presence that reflects your brand values and engages your target audience effectively.",
+            "style": {
+              "fontSize": "1.1rem",
+              "lineHeight": "1.7",
+              "color": "#374151",
+              "fontFamily": "Inter, sans-serif",
+              "maxWidth": "800px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "overview-details",
+      "type": "text",
+      "data": {
+        "text": "**Project Details:**\n\n• **Project Type:** Website Design & Development\n• **Timeline:** 8-12 weeks\n• **Team Size:** 4-6 specialists\n• **Technology Stack:** Modern web technologies\n• **Target Audience:** [To be defined based on client needs]\n• **Key Objectives:** [To be refined during discovery phase]\n\n**What We'll Deliver:**\n\n• Responsive website design\n• Content management system\n• SEO optimization\n• Performance optimization\n• Training and documentation\n• Ongoing support options",
+        "style": {
+          "fontSize": "1.1rem",
+          "lineHeight": "1.8",
+          "color": "#374151",
+          "fontFamily": "Inter, sans-serif",
+          "maxWidth": "700px",
+          "margin": "40px auto"
+        }
+      }
+    },
+    {
+      "id": "overview-timeline",
+      "type": "colored-background",
+      "data": {
+        "backgroundType": "solid",
+        "backgroundColor": "#1e293b",
+        "padding": "60px 40px",
+        "textAlign": "center"
+      },
+      "content": [
+        {
+          "id": "timeline-title",
+          "type": "text",
+          "data": {
+            "text": "Project Timeline Overview",
+            "style": {
+              "fontSize": "2rem",
+              "fontWeight": "bold",
+              "color": "#ffffff",
+              "fontFamily": "Inter, sans-serif",
+              "marginBottom": "40px"
+            }
+          }
+        },
+        {
+          "id": "timeline-steps",
+          "type": "text",
+          "data": {
+            "text": "**Phase 1: Discovery & Planning (2 weeks)**\n• Requirements gathering\n• User research\n• Technical architecture\n• Project planning\n\n**Phase 2: Design & Prototyping (3 weeks)**\n• Wireframing\n• Visual design\n• User experience design\n• Client feedback & revisions\n\n**Phase 3: Development (4-6 weeks)**\n• Frontend development\n• Backend development\n• Content integration\n• Testing & optimization\n\n**Phase 4: Launch & Support (1 week)**\n• Deployment\n• Training\n• Documentation\n• Go-live support",
+            "style": {
+              "fontSize": "1rem",
+              "lineHeight": "1.8",
+              "color": "#e2e8f0",
+              "fontFamily": "Inter, sans-serif",
+              "textAlign": "left",
+              "maxWidth": "600px",
+              "margin": "0 auto"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

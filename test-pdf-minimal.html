@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Minimal PDF Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+      .pdf-page {
+        width: 210mm;
+        height: 297mm;
+        background: white;
+        border: 1px solid #ccc;
+        margin: 20px auto;
+        padding: 20mm;
+        box-sizing: border-box;
+      }
+      .section-content {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .gradient-bg {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981);
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Minimal PDF Export Test</h1>
+
+    <div id="section-1" class="pdf-page gradient-bg">
+      <div class="section-content">
+        <h1 style="font-size: 3rem; margin-bottom: 1rem">VOIMA</h1>
+        <h2 style="font-size: 1.5rem; margin-bottom: 2rem">PROPOSAL BUILDER</h2>
+        <h3 style="font-size: 2rem; margin-bottom: 1rem">
+          Website Design & Development Proposal
+        </h3>
+        <p style="font-size: 1.2rem">Prepared for: Ahmed Magdy</p>
+      </div>
+    </div>
+
+    <div id="section-2" class="pdf-page">
+      <div class="section-content">
+        <h1 style="font-size: 2rem; margin-bottom: 1rem">Introduction</h1>
+        <p style="font-size: 1.1rem; line-height: 1.6">
+          This is a test section to verify that the PDF export is working
+          correctly.
+        </p>
+      </div>
+    </div>
+
+    <button
+      onclick="exportPDF()"
+      style="
+        margin: 20px;
+        padding: 15px 30px;
+        font-size: 16px;
+        background: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      "
+    >
+      Export PDF
+    </button>
+
+    <script>
+      async function exportPDF() {
+        try {
+          console.log('Starting PDF export...');
+
+          const pdf = new jsPDF({
+            orientation: 'portrait',
+            unit: 'mm',
+            format: 'a4',
+          });
+
+          // Get all sections
+          const sections = document.querySelectorAll('.pdf-page');
+          console.log('Found sections:', sections.length);
+
+          for (let i = 0; i < sections.length; i++) {
+            const section = sections[i];
+            console.log(`Processing section ${i + 1}:`, section.id);
+
+            if (i > 0) {
+              pdf.addPage();
+            }
+
+            // Convert section to canvas
+            const canvas = await html2canvas(section, {
+              scale: 2,
+              useCORS: true,
+              allowTaint: true,
+              backgroundColor: null,
+              width: section.offsetWidth,
+              height: section.offsetHeight,
+              logging: true,
+            });
+
+            console.log('Canvas created:', canvas.width, 'x', canvas.height);
+
+            // Calculate dimensions
+            const pageWidth = 210 - 40; // A4 width minus margins
+            const pageHeight = 297 - 40; // A4 height minus margins
+
+            const imgWidth = pageWidth;
+            const imgHeight = (canvas.height * imgWidth) / canvas.width;
+            const finalHeight = Math.min(imgHeight, pageHeight);
+            const finalWidth = (canvas.width * finalHeight) / canvas.height;
+
+            // Add image to PDF
+            const imgData = canvas.toDataURL('image/png', 1.0);
+            pdf.addImage(imgData, 'PNG', 20, 20, finalWidth, finalHeight);
+
+            console.log(`Section ${i + 1} added to PDF`);
+          }
+
+          // Save PDF
+          pdf.save('test-proposal.pdf');
+          console.log('PDF exported successfully!');
+        } catch (error) {
+          console.error('Error exporting PDF:', error);
+        }
+      }
+    </script>
+  </body>
+</html>

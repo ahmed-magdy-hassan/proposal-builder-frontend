@@ -1,0 +1,159 @@
+{
+  "id": "cover-page",
+  "title": "Cover Page",
+  "type": "cover",
+  "order": 0,
+  "pageStyles": {
+    "backgroundType": "gradient",
+    "gradient": {
+      "type": "linear",
+      "direction": "135deg",
+      "stops": [
+        { "color": "#3b82f6", "position": 0 },
+        { "color": "#8b5cf6", "position": 50 },
+        { "color": "#10b981", "position": 100 }
+      ]
+    },
+    "textColor": "#ffffff",
+    "padding": {
+      "top": 120,
+      "right": 40,
+      "bottom": 120,
+      "left": 40
+    }
+  },
+  "containers": [
+    {
+      "id": "cover-page-container",
+      "type": "container",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "top-date-container",
+          "type": "text",
+          "data": {
+            "text": "SEPTEMBER 2030",
+            "isRichText": false
+          },
+          "order": 0,
+          "styles": {
+            "fontSize": 14,
+            "fontFamily": "Inter, sans-serif",
+            "color": "#B5C8C5",
+            "textAlign": "left",
+            "margin": { "top": 20, "bottom": 40 }
+          }
+        },
+        {
+          "id": "center-section",
+          "type": "container",
+          "layout": "vertical",
+          "children": [
+            {
+              "id": "logo-container",
+              "type": "text",
+              "data": {
+                "text": "ATOMICA LABS",
+                "isRichText": false
+              },
+              "order": 0,
+              "styles": {
+                "fontSize": 16,
+                "fontFamily": "Inter, sans-serif",
+                "color": "#FFFFFF",
+                "fontWeight": "600",
+                "textAlign": "left",
+                "margin": { "bottom": 24 }
+              }
+            },
+            {
+              "id": "title-container",
+              "type": "text",
+              "data": {
+                "text": "Project Proposal",
+                "isRichText": false
+              },
+              "order": 1,
+              "styles": {
+                "fontSize": 36,
+                "fontFamily": "Inter, sans-serif",
+                "color": "#FFFFFF",
+                "fontWeight": "700",
+                "textAlign": "left",
+                "lineHeight": 1.2,
+                "margin": { "bottom": 12 }
+              }
+            },
+            {
+              "id": "subtitle-container",
+              "type": "text",
+              "data": {
+                "text": "Development of Myxeria version 4.0",
+                "isRichText": false
+              },
+              "order": 2,
+              "styles": {
+                "fontSize": 18,
+                "fontFamily": "Inter, sans-serif",
+                "color": "#90E0B4",
+                "fontWeight": "500",
+                "textAlign": "left"
+              }
+            }
+          ],
+          "order": 1
+        },
+        {
+          "id": "end-section",
+          "type": "container",
+          "layout": "columns",
+          "columns": 2,
+          "children": [
+            {
+              "id": "presented-to-container",
+              "type": "text",
+              "data": {
+                "text": "PRESENTED TO:\nSamira Hadid",
+                "isRichText": false
+              },
+              "order": 0,
+              "styles": {
+                "fontSize": 12,
+                "fontFamily": "Inter, sans-serif",
+                "color": "#B5C8C5",
+                "textAlign": "left"
+              }
+            },
+            {
+              "id": "presented-by-container",
+              "type": "text",
+              "data": {
+                "text": "PRESENTED BY:\nTrisca Laghari",
+                "isRichText": false
+              },
+              "order": 1,
+              "styles": {
+                "fontSize": 12,
+                "fontFamily": "Inter, sans-serif",
+                "color": "#B5C8C5",
+                "textAlign": "left"
+              }
+            }
+          ],
+          "order": 2,
+          "styles": {
+            "margin": { "top": 80 }
+          }
+        }
+      ],
+      "order": 0,
+      "styles": {
+        "backgroundColor": "#1E3C35",
+        "padding": { "top": 40, "right": 40, "bottom": 40, "left": 40 },
+        "borderRadius": 8,
+        "gap": 24
+      }
+    }
+  ],
+  "content": []
+}
